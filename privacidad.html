@@ -22,21 +22,21 @@
 <main class="wrap doc">
     <p class="eyebrow">Política de privacidad</p>
     <h1>Cómo trata Marrow Calendar tu información</h1>
-    <p class="dates">Fecha de entrada en vigor: 8 de septiembre de 2026 · Última actualización: 18 de octubre de 2026</p>
+    <p class="dates">Fecha de entrada en vigor: 8 de septiembre de 2026 · Última actualización: 8 de diciembre de 2026</p>
 
     <p class="lede">Esta página explica qué hace Marrow Calendar ("la app", "nosotros") con tu
       información. Está escrita para leerse, no para sobrevivirla. Si algo no queda
       claro, escríbenos a <strong>contacto@marrowcalendar.com</strong>.</p>
 
     <div class="tldr">
-      <p>Tus eventos, avisos y los colores que asignas se quedan <strong>en tu
+      <p>Tus eventos, recordatorios y los colores que asignas se quedan <strong>en tu
         dispositivo</strong> y en <strong>tu propia cuenta de iCloud</strong>. No
         tenemos servidor ni copia.</p>
       <p>No tenemos cuentas, y no te pedimos tu nombre, email ni teléfono.</p>
       <p>No usamos analítica ni SDK de rastreo, y no hay anuncios. No vendemos ni
         compartimos datos personales.</p>
       <p>Algunas funciones envían datos a <strong>Apple</strong> (acceso al
-        calendario, búsqueda de lugares, compra dentro de la app) para poder
+        calendario, búsqueda de lugares, el tiempo, compra dentro de la app) para poder
         funcionar. Ese tratamiento lo cubre la
         <a href="https://www.apple.com/legal/privacy/">Política de Privacidad de Apple</a>.</p>
     </div>
@@ -47,14 +47,16 @@
       calendario de iCloud:</p>
     <table>
       <tr><th>Qué</th><th>Para qué</th><th>Dónde vive</th></tr>
-      <tr><td>Tus eventos y avisos, incluida cualquier URL o nota que añadas</td><td>Mostrar y editar tu calendario</td><td>La base de datos del sistema Calendario (dispositivo + tu iCloud, gestionado por iOS)</td></tr>
+      <tr><td>Tus eventos y recordatorios, incluida cualquier URL o nota que añadas</td><td>Mostrar y editar tu calendario</td><td>La base de datos del sistema Calendario (dispositivo + tu iCloud, gestionado por iOS)</td></tr>
       <tr><td>Un color que asignas a un evento</td><td>Capa visual que la app añade sobre tu calendario</td><td>En tu dispositivo (<code>UserDefaults</code>)</td></tr>
       <tr><td>Archivos adjuntos a un evento (Marrow Plus)</td><td>Guardar un documento —una entrada, un justificante, un PDF— junto al evento</td><td>Solo en tu dispositivo, en el almacenamiento propio de la app. No forma parte de tu calendario ni de iCloud, y no es visible desde la app Calendario ni ninguna otra</td></tr>
       <tr><td>Apariencia e idioma elegidos</td><td>Recordar cómo te gusta ver la app y en qué idioma</td><td>En tu dispositivo (<code>UserDefaults</code>)</td></tr>
       <tr><td>Tu elección de aviso diario del dato del día (activado o no, y la hora)</td><td>Programar esa notificación</td><td>En tu dispositivo (<code>UserDefaults</code>)</td></tr>
+      <tr><td>Si permites la ubicación para el tiempo: la última previsión, el nombre del sitio y tu ubicación redondeada a 1 km aproximadamente</td><td>Mostrar el tiempo en la app y en sus widgets sin pedirlo cada vez</td><td>Solo en tu dispositivo. Se borra cuando retiras el permiso, la siguiente vez que abres la app</td></tr>
+      <tr><td>Si das acceso a Recordatorios: tus recordatorios se leen y se cambian en la base de datos de Recordatorios de Apple. Marrow no guarda copia</td><td>Mostrar tus tareas en la app y en su widget, y marcarlas como hechas</td><td>La base de datos del sistema Recordatorios (dispositivo + tu iCloud, gestionado por iOS)</td></tr>
       <tr><td>Si has desbloqueado Marrow Plus</td><td>Restaurar tu compra sin volver a preguntar y decidir qué muestran los widgets</td><td>En tu dispositivo; el registro de compra en sí lo tiene Apple</td></tr>
     </table>
-    <p>Para que los widgets de la pantalla de inicio y de bloqueo puedan mostrar tu agenda y tu apariencia, la app comparte con ellos —solo dentro de tu iPhone, mediante un grupo de apps de Apple— la apariencia, el idioma, si tienes Plus y los colores de tus eventos. Los widgets leen tus eventos directamente del calendario del sistema, igual que la app.</p>
+    <p>Para que los widgets de la pantalla de inicio y de bloqueo puedan mostrar tu agenda y tu apariencia, la app comparte con ellos —solo dentro de tu iPhone, mediante un grupo de apps de Apple— la apariencia, el idioma, si tienes Plus, los colores de tus eventos y, si permitiste la ubicación, la previsión guardada. Los widgets leen tus eventos directamente del calendario del sistema, igual que la app.</p>
     <p>No podemos ver nada de esto. No se nos transmite. Los archivos adjuntos no
       se sincronizan entre tus dispositivos —se quedan en el iPhone donde los
       añadiste— y se borran automáticamente si eliminas el evento o la app.</p>
@@ -66,9 +68,16 @@
       el resto de la app (la fecha y el dato histórico) sigue funcionando.</p>
     <p>Los datos de calendario se leen y se escriben en el almacén del sistema
       Calendario. La app no copia tus eventos a ningún otro sitio.</p>
+    <p>El resumen de tu año (del 31 de diciembre al 14 de enero) se calcula en tu
+      iPhone a partir del calendario cada vez que lo abres. No se guarda ningún
+      resumen de tus eventos.</p>
+    <p>También puedes preguntarle a Siri o a Atajos qué tienes hoy, o pedirle que añada un evento. Marrow responde en tu iPhone y antes te pide desbloquearlo. Siri es un servicio de Apple y se rige por su política de privacidad.</p>
 
     <h2>3. Notificaciones</h2>
-    <p>Marrow puede enviarte dos tipos de notificación, <strong>siempre locales</strong>: el aviso diario del dato del día (si lo activas en Ajustes) y los avisos de tus eventos, para que lleguen aunque las notificaciones de la app Calendario estén desactivadas. Se programan y se disparan en tu iPhone, sin pasar por ningún servidor nuestro. El permiso lo gestionas tú en Ajustes de iOS y puedes retirarlo cuando quieras.</p>
+    <p>Marrow puede enviarte tres tipos de notificación, <strong>siempre locales</strong>: el aviso diario del dato del día (si lo activas en Ajustes); los avisos de tus eventos, para que lleguen aunque las notificaciones de la app Calendario estén desactivadas; y, una vez al año el 31 de diciembre, uno de que el resumen de tu año está listo (solo si permites las notificaciones: a finales de diciembre la app ofrece un botón para activar este aviso, y es entonces cuando iOS te pregunta). Se programan y se disparan en tu iPhone, sin pasar por ningún servidor nuestro. El permiso lo gestionas tú en Ajustes de iOS y puedes retirarlo cuando quieras.</p>
+
+    <h3>Guardar una tarjeta en Fotos</h3>
+    <p>Si eliges «Guardar imagen» al compartir una tarjeta (un dato del día o tu año), iOS pide permiso para <strong>añadir</strong> a tu fototeca. Marrow no puede ver, leer ni cambiar tus fotos.</p>
 
     <h2>4. Búsqueda de lugares</h2>
     <p>Cuando escribes una ubicación en un evento, el texto que tecleas se envía
@@ -77,14 +86,31 @@
       gestiona Apple y está sujeto a su política de privacidad. Si nunca añades
       una ubicación, no se realiza ninguna búsqueda.</p>
 
-    <h2>5. El "dato del día"</h2>
+    <h2>5. El tiempo y la ubicación</h2>
+    <p>El tiempo es parte de Marrow Plus (y de su prueba gratuita). La primera vez
+      que abres un día teniéndolo, la app pide permiso para usar tu ubicación
+      mientras la usas, para enseñarte el tiempo, y solo pide tu ubicación
+      <strong>aproximada</strong>. Puedes decir que no: el resto de la app funciona
+      igual. Esa ubicación se redondea a 1 km aproximadamente y se envía a
+      <strong>Apple</strong> para obtener la previsión (Apple Weather, mediante
+      WeatherKit) y el nombre del sitio. A nosotros no se nos envía nada y no
+      guardamos historial de ubicaciones. Los widgets del tiempo pueden
+      actualizarse solos de la misma manera. Los datos del tiempo se muestran con
+      la atribución de Apple Weather y un enlace a sus
+      <a href="https://weatherkit.apple.com/legal-attribution.html">fuentes de datos</a>.</p>
+    <p>Puedes retirar el permiso cuando quieras en Ajustes de iOS › Privacidad ›
+      Localización. La siguiente vez que abras Marrow borra la previsión y la
+      ubicación guardadas.</p>
+
+    <h2>6. El "dato del día"</h2>
     <p>Los hechos históricos que muestra la app (uno por cada día del año, en los nueve idiomas de la app) vienen incluidos dentro de la
       propia app. Mostrarlos no requiere ninguna petición de red y no envía nada
       a ningún sitio. Cada dato enlaza a un artículo de Wikipedia; al abrir ese
       enlace se carga en tu navegador, y ahí aplica la
       <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Política de Privacidad de la Fundación Wikimedia</a>.</p>
+    <p>Si tocas «Avisar de un dato erróneo», tu app de correo abre un mensaje para nosotros con el título, la fecha y el identificador del dato, el idioma y la versión de la app ya escritos. No se envía nada si no pulsas enviar. Si lo envías, recibimos tu dirección de correo y lo que hayas escrito, y solo los usamos para revisar el dato y contestarte.</p>
 
-    <h2>6. Compras</h2>
+    <h2>7. Compras</h2>
     <p>Marrow Plus se vende a través del <strong>App Store</strong> como un pago
       único (sin suscripción). La transacción, tu método de pago y el recibo los
       gestiona enteramente <strong>Apple</strong>. Nosotros solo recibimos
@@ -92,7 +118,7 @@
       pago. Restaurar una compra usa StoreKit y tu Apple ID; no crea ninguna
       cuenta con nosotros.</p>
 
-    <h2>7. Lo que NO hacemos</h2>
+    <h2>8. Lo que NO hacemos</h2>
     <ul>
       <li>Sin cuentas, inicios de sesión ni contraseñas.</li>
       <li>Sin anuncios ni SDK publicitarios.</li>
@@ -101,11 +127,11 @@
       <li>Sin perfiles construidos sobre ti por nuestra parte.</li>
     </ul>
 
-    <h2>8. Menores</h2>
+    <h2>9. Menores</h2>
     <p>La app no está dirigida a menores de 13 años (o la edad mínima equivalente
       en tu país). No recopilamos a sabiendas datos personales de menores.</p>
 
-    <h2>9. Tus derechos</h2>
+    <h2>10. Tus derechos</h2>
     <p>Como no tenemos ningún dato personal tuyo en ningún servidor, no hay nada
       que exportar o borrar por nuestra parte. Tú tienes el control directo:</p>
     <ul>
@@ -121,19 +147,20 @@
       Albistegui Aguirre, Barrio Olabarrieta 74, Caserío Aiastui 74, 20560 Oñati
       (Gipuzkoa), España</strong>.</p>
 
-    <h2>10. Conservación de datos</h2>
+    <h2>11. Conservación de datos</h2>
     <p>Las preferencias persisten en tu dispositivo hasta que las cambies o
-      borres la app. No guardamos datos personales, así que no hay ningún plazo
-      de conservación que declarar por nuestra parte.</p>
+      borres la app. La app no nos envía datos personales. Si nos escribes,
+      guardamos tu correo solo el tiempo necesario para atenderlo; puedes pedirnos
+      que lo borremos.</p>
 
-    <h2>11. Cambios en esta política</h2>
+    <h2>12. Cambios en esta política</h2>
     <p>Si cambiamos cómo trata la app los datos —por ejemplo, si una versión
       futura añade sincronización entre dispositivos de tus preferencias o algún
       tipo de publicidad— actualizaremos esta página, cambiaremos la fecha de
       "última actualización" y lo indicaremos en las notas de la versión del App
       Store.</p>
 
-    <h2>12. Contacto</h2>
+    <h2>13. Contacto</h2>
     <div class="contact-card">
       <p class="name">Mikel Albistegui Aguirre</p>
       <p>Email: <a href="mailto:contacto@marrowcalendar.com">contacto@marrowcalendar.com</a></p>
